@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Marks & Spencer Canarias",
+    "category": "Moda",
+    "island": "Gran Canaria",
+    "status": "verified",
+    "shipping_note": "Envío a domicilio gratuito en pedidos superiores a 65 €. Para pedidos inferiores, el coste se muestra antes de confirmar.",
+    "shipping_cost": null,
+    "source_url": "https://marksandspencercanarias.com/pages/opciones-de-entrega",
+    "last_checked": null
+  },
+  {
+    "name": "Coosy",
+    "category": "Moda",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar condiciones de envío a Gran Canaria.",
+    "shipping_cost": null,
+    "source_url": "https://www.coosy.es/pages/nuestras-tiendas",
+    "last_checked": null
+  },
+  {
+    "name": "Runize",
+    "category": "Deporte",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar condiciones de envío a Gran Canaria.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "HSN",
+    "category": "Deporte",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "KUROBA",
+    "category": "Moda",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "BricoGeek",
+    "category": "Tecnología",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Gabo & Gordo",
+    "category": "Mascotas",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Computer Canarias",
+    "category": "Tecnología",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Powerplanet Canarias",
+    "category": "Tecnología",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Primor",
+    "category": "Belleza",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Parfois",
+    "category": "Moda",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Lidl",
+    "category": "Hogar",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Gymshark",
+    "category": "Deporte",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Hawkers",
+    "category": "Moda",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Sephora",
+    "category": "Belleza",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  },
+  {
+    "name": "Sklum",
+    "category": "Hogar",
+    "island": "Gran Canaria",
+    "status": "pending",
+    "shipping_note": "Pendiente de verificar.",
+    "shipping_cost": null,
+    "source_url": "",
+    "last_checked": null
+  }
+]

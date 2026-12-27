@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Llega a Canarias? | Gran Canaria</title>
+<meta name="description" content="Comprueba qué tiendas online envían a Gran Canaria y qué gastos debes tener en cuenta.">
+<style>
+:root{--dark:#102b24;--green:#176b52;--lime:#d8f36a;--bg:#f5f7f2;--ink:#17231f;--muted:#66736d;--line:#e1e8df}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:var(--dark);color:white;padding:18px max(20px,calc((100% - 1100px)/2));display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:900;font-size:20px}.brand span{color:var(--lime)}.island{font-size:13px;border:1px solid #527067;border-radius:30px;padding:7px 12px}
+.hero,.main{max-width:1100px;margin:auto;padding-left:20px;padding-right:20px}.hero{padding-top:55px;padding-bottom:35px}
+.kicker{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:800}
+h1{font-size:clamp(38px,6vw,62px);letter-spacing:-2.5px;line-height:1.03;margin:12px 0;max-width:750px}
+.hero p{color:var(--muted);font-size:18px;max-width:700px}
+.search{display:flex;gap:10px;max-width:760px;margin-top:25px}.search input{flex:1;min-width:0;padding:15px;border:1px solid var(--line);border-radius:12px;font-size:16px}.search button{border:0;border-radius:12px;background:var(--green);color:white;font-weight:800;padding:0 20px}
+.main{padding-bottom:60px}.notice{background:#fff5d9;border:1px solid #efdfb3;color:#66501b;padding:14px 16px;border-radius:12px;margin:12px 0 24px;font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.filters button{border:1px solid var(--line);background:white;border-radius:30px;padding:9px 13px;cursor:pointer}.filters button.active{background:#dff0e8;border-color:#a9d2bd;color:#10563f;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;min-height:195px;display:flex;flex-direction:column}.top{display:flex;justify-content:space-between;gap:8px}.card h3{margin:0;font-size:18px}.cat{font-size:12px;color:var(--muted)}.badge{font-size:11px;font-weight:800;border-radius:20px;padding:5px 8px;background:#fff2cf;color:#815b0a;height:max-content;white-space:nowrap}.badge.verified{background:#e1f3e8;color:#176044}.card p{font-size:14px;color:var(--muted);margin:14px 0}.card a{margin-top:auto;color:var(--green);font-size:13px;font-weight:800;text-decoration:none}.empty{background:white;border-radius:14px;padding:30px;text-align:center;color:var(--muted);grid-column:1/-1}
+.calc{background:var(--dark);color:white;border-radius:18px;padding:22px;margin-top:35px;display:grid;grid-template-columns:1fr 1.2fr;gap:20px}.calc p{color:#c4d5ce;font-size:14px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fields label{font-size:12px;color:#d4e4dc}.fields input,.fields select{width:100%;margin-top:5px;padding:11px;border:0;border-radius:9px;font-size:16px}.total{grid-column:1/-1;background:#1c4035;padding:13px;border-radius:10px;display:flex;justify-content:space-between;gap:12px;align-items:center}.total strong{font-size:23px}.small{font-size:12px;color:#d1dfd8}
+footer{text-align:center;background:#e9eee7;color:var(--muted);padding:24px;font-size:13px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.calc{grid-template-columns:1fr}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.search{flex-direction:column}.search button{padding:14px}.island{font-size:11px}h1{letter-spacing:-1.5px}.total{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="brand">¿Llega a <span>Canarias?</span></div><div class="island">Gran Canaria</div></header>
+<section class="hero"><div class="kicker">Compra online con información clara</div>
+<h1>Antes de comprar,<br>comprueba si llega.</h1>
+<p>Busca tiendas, revisa sus condiciones de envío y calcula los gastos que ya conoces. Los datos pendientes se muestran claramente.</p>
+<div class="search"><input id="q" placeholder="Busca una tienda o categoría…" aria-label="Buscar tienda"><button id="clear">Limpiar búsqueda</button></div></section>
+<main class="main">
+<div class="notice"><b>Transparencia:</b> “Pendiente de verificar” no significa que la tienda no envíe. Significa que todavía no hemos confirmado sus condiciones para Gran Canaria. No tomes esos registros como una garantía de entrega.</div>
+<h2>Tiendas del catálogo</h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div>
+<section class="calc"><div><h2>Calcula tu coste conocido</h2><p>Introduce el precio, el envío y otros gastos que la tienda o el transportista te hayan confirmado. Si falta algún importe, el resultado no será el coste final garantizado.</p></div>
+<div class="fields">
+<label>Producto (€)<input id="price" type="number" min="0" step=".01" placeholder="0,00"></label>
+<label>Envío (€)<input id="shipping" type="number" min="0" step=".01" placeholder="0,00"></label>
+<label>Otros gastos confirmados (€)<input id="other" type="number" min="0" step=".01" placeholder="0,00"></label>
+<label>¿Están confirmados todos?<select id="known"><option value="no">No / no lo sé</option><option value="yes">Sí</option></select></label>
+<div class="total"><span><span class="small" id="label">Subtotal conocido · pueden faltar gastos</span><br><strong id="total">0,00 €</strong></span><span class="small" id="note">No es un precio final garantizado.</span></div>
+</div></section>
+</main><footer>¿Llega a Canarias? · Proyecto independiente · Información sujeta a la fecha de comprobación.</footer>
+<script>
+let stores=[],category="Todas";
+const cats=["Todas","Moda","Tecnología","Deporte","Hogar","Belleza","Mascotas","Otras"];
+const filters=document.getElementById("filters"),grid=document.getElementById("grid");
+cats.forEach(c=>{let b=document.createElement("button");b.textContent=c;b.className=c==="Todas"?"active":"";b.onclick=()=>{category=c;[...filters.children].forEach(x=>x.classList.toggle("active",x.textContent===c));render()};filters.appendChild(b)});
+async function load(){try{const r=await fetch("./stores.json");stores=await r.json();render()}catch(e){grid.innerHTML='<div class="empty">No se pudo cargar el catálogo. Comprueba que stores.json está junto a index.html.</div>'}}
+function render(){const q=document.getElementById("q").value.toLowerCase().trim();let rows=stores.filter(s=>(category==="Todas"||s.category===category)&&(`${s.name} ${s.category}`.toLowerCase().includes(q)));grid.innerHTML="";if(!rows.length){grid.innerHTML='<div class="empty">No se encontraron tiendas.</div>';return}
+rows.forEach(s=>{let el=document.createElement("article");el.className="card";let verified=s.status==="verified";el.innerHTML=`<div class="top"><div><h3></h3><div class="cat"></div></div><span class="badge ${verified?"verified":""}">${verified?"Comprobado":"Pendiente"}</span></div><p></p>${s.source_url?'<a target="_blank" rel="noopener">Consultar fuente ↗</a>':''}`;el.querySelector("h3").textContent=s.name;el.querySelector(".cat").textContent=s.category;el.querySelector("p").textContent=s.shipping_note||"Condiciones pendientes de verificar.";if(s.source_url)el.querySelector("a").href=s.source_url;grid.appendChild(el)})}
+document.getElementById("q").addEventListener("input",render);document.getElementById("clear").onclick=()=>{document.getElementById("q").value="";category="Todas";[...filters.children].forEach(x=>x.classList.toggle("active",x.textContent==="Todas"));render()};
+function money(n){return n.toLocaleString("es-ES",{style:"currency",currency:"EUR"})}
+function calc(){let p=+price.value||0,s=+shipping.value||0,o=+other.value||0;total.textContent=money(p+s+o);let all=known.value==="yes";label.textContent=all?"Total con importes introducidos":"Subtotal conocido · pueden faltar gastos";note.textContent=all?"Basado en los importes que has confirmado.":"No es un precio final garantizado."}
+["price","shipping","other","known"].forEach(id=>document.getElementById(id).addEventListener("input",calc));load();calc();
+</script></body></html>
